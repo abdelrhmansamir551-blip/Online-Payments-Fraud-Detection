@@ -9,3 +9,6 @@ This project aims to analyze online payment transactions and identify fraudulent
 - GitHub
 - Microsoft Power BI
 - Microsoft Excel
+## Development Status
+
+Project setup and repository structure completed.
